@@ -81,6 +81,19 @@ Du behøver ikke alle, men de gør det lettere at redigere filer og fejlsøge.
 
 Ja, det kan lade sig gøre. Home Assistant skal så køre i en virtuel maskine eller i Docker Desktop, det kræver flere ressourcer, og USB-enheder som en Zigbee-dongle er mere besværlige. Jeg har ikke selv prøvet det, så resten af guiden handler om Linux.
 
+## Andre muligheder for hardware
+
+Guiden bygger på en bærbar computer, men det er ikke den eneste vej. Her er nogle andre muligheder.
+
+| Mulighed | Passer til | Fordele | Ulemper |
+|---|---|---|---|
+| **All-in-one med touch** | Den, der vil have én enhed med en større skærm, der hænger på væggen | Større skærm. Skærm, computer og touch i én enhed. Brugte kan være billige. | Større strømforbrug. |
+| **NAS** (QNAP, Synology eller andre) | Den, der allerede har en NAS til backup og filer | Kører mange ting i Docker på nogle modeller. Kan være en oplagt mulighed, hvis du allerede har en. | Kræver en anden enhed til visning. Ikke lavet til at være hovedcomputer til Home Assistant. |
+| **Mini-pc** | Den, der vil have en lille computer til Home Assistant, som kan stå skjult | Lille og billig. Kan bruges til Home Assistant. | Kræver en skærm til visning. |
+| **Raspberry Pi** | Den, der vil have en billig og lille løsning og gerne vil bygge selv | Billig, lille og lavt strømforbrug. | Mindre kraftig end en pc. Kræver en skærm til visning. Ikke testet af mig. |
+| **Tablet** | Den, der har en tablet liggende | Skærmen er allerede der. Tabletten kan bruges til andet. | Batteriet står hele tiden på strøm, og det kan slide det ned. Skal have sin egen kioskopsætning, som jeg ikke har testet. |
+| **Skærm med touch** | Den, der vil have en større skærm end tabletten, koblet til NAS, mini-pc eller Raspberry Pi | Skærmen kan vælges frit. Computeren kan stå skjult. | Kræver en computer til at forsyne skærmen. Skærmen skal have strøm. |
+
 ## Før du starter
 
 - **Installationen af Linux sletter alt på computeren.** Gem det, du vil beholde.
