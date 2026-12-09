@@ -73,6 +73,7 @@ Du behøver ikke alle, men de gør det lettere at redigere filer og fejlsøge.
 - **Visual Studio Code** (gratis), til at redigere konfigurationsfiler. Udvidelser til YAML og Home Assistant viser fejl med det samme.
 - **VS Code med udvidelsen "Remote - SSH"**, så du kan redigere filerne på infoskærmen fra din egen computer.
 - **Terminal**, som følger med Ubuntu, til kommandoer.
+- **JuiceSSH** (Android), hvis du er lidt teknisk og vil logge ind på infoskærmen fra telefonen. Det er en tredjepartsapp, så vælg den selv.
 - **balenaEtcher eller Rufus**, til at lave USB-nøglen.
 - **Rescuezilla**, til en komplet kopi af disken.
 
@@ -85,3 +86,7 @@ Ja, det kan lade sig gøre. Home Assistant skal så køre i en virtuel maskine e
 - **Installationen af Linux sletter alt på computeren.** Gem det, du vil beholde.
 - **Åbn aldrig porte i routeren** mod Home Assistant. Vil du have adgang udefra, så brug fx Tailscale.
 - Læs, hvad Claude vil gøre, før du siger ja, især kommandoer med `sudo` (administratorrettigheder).
+
+## Licens
+
+Guiden er udgivet under [Creative Commons Navngivelse 4.0 (CC BY 4.0)](LICENSE). Du må dele og bearbejde den, også til kommerciel brug, så længe du angiver, hvor den stammer fra.
