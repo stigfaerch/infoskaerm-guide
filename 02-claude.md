@@ -30,6 +30,13 @@ mkdir -p ~/homeassistant && cd ~/homeassistant && claude
 
 Første gang logger du ind. Står der noget andet i den officielle vejledning på <https://code.claude.com/docs>, så følg den.
 
+## Claude på telefonen
+
+Installer **Claude-appen** på din telefon, og log ind med samme konto. Den er nyttig til to ting:
+
+- **Tage billeder af noget:** Fx modelnummeret på bunden af computeren, en led-pære, et stik eller en pakke med ledninger. Så kan du spørge, hvad det er, og hvordan det bruges, uden at søge selv.
+- **Styre udviklingen fra telefonen:** Med Remote Control kan du arbejde videre på infoskærmen fra sofaen. Se afsnittet "Sådan har jeg arbejdet" nedenfor.
+
 ## Gode vaner fra start
 
 - Bed Claude om at oprette en fil, `CLAUDE.md`, med beslutninger om maskinen og familien. Så husker den dem næste gang.
@@ -42,3 +49,7 @@ Første gang logger du ind. Står der noget andet i den officielle vejledning p�
 - **Fra telefonen:** Med **Remote Control** styrer man fra Claude-appen en session, der kører på infoskærmen. Jeg har derfor kunnet udvikle videre uden at stå ved skærmen. Maskinen skal være tændt, og sessionen skal køre. Start den med `/remote-control` inde i Claude Code.
 - **Ved skærmen:** Man kan også stå og tale til den og se resultatet med det samme. Tjek, at tale virker på dansk i din opsætning.
 - Enkelte godkendelser har jeg ikke kunnet give fra telefonen. Så må det vente, til man er ved skærmen.
+
+---
+
+[← Oversigt](README.md) · [Forrige: Installer Linux](01-linux.md) · Næste: [Installer Home Assistant](03-home-assistant.md)

@@ -34,3 +34,7 @@ Skriv en gendannelsesvejledning, og test den uden at røre det kørende system.
 4. Tjek skærm, login og enheder.
 
 Gem vejledningen et sted, du kan læse den, **når computeren ikke virker**.
+
+---
+
+[← Oversigt](README.md) · [Forrige: Valgfrit: skån batteriet](05-batteri.md) · Næste: [Beskriv jeres ønsker, og byg](07-oensker.md)

@@ -61,3 +61,7 @@ Det var svært at finde et godt beslag, der er beregnet til en bærbar som skær
 - **Sørg for luft omkring computeren.** Dæk ikke ventilationshullerne, og se efter, hvor luften går ind og ud, før du bygger. Hold øje med varmen de første dage.
 - Tænk over, hvor stik og ledninger sidder, før højden og placeringen vælges.
 - Brug skruer og rawlplugs, der passer til væggen og vægten.
+
+---
+
+[← Oversigt](README.md) · [Forrige: Installer Home Assistant](03-home-assistant.md) · Næste: [Valgfrit: skån batteriet](05-batteri.md)

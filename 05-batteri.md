@@ -15,3 +15,7 @@ Hvis ja, så slå det til, så det også gælder efter genstart.
 Vis batteriprocent og opladningsstatus i Home Assistant, og send besked til min
 telefon ved strømsvigt og ved lavt batteri.
 ```
+
+---
+
+[← Oversigt](README.md) · [Forrige: Vis den på skærmen](04-skaerm.md) · Næste: [Backup og vejen tilbage](06-backup.md)

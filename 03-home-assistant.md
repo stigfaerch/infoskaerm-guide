@@ -36,3 +36,7 @@ services:
 1. Åbn <http://localhost:8123>, og opret din administratorbruger.
 2. Opret en bruger **uden** administratorrettigheder til selve skærmen, og gerne en til hver i familien.
 3. Slå tofaktorlogin til for administratoren.
+
+---
+
+[← Oversigt](README.md) · [Forrige: Få Claude i gang](02-claude.md) · Næste: [Vis den på skærmen](04-skaerm.md)

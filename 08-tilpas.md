@@ -37,3 +37,7 @@ Forklar, om det er en rigtig spærring, eller om knappen kun er skjult.
 ```
 
 Det sidste er vigtigt: Den fælles skærm er typisk logget ind som én bruger, så den kan ikke vide, hvem der står foran den. En skjult knap er ikke det samme som sikkerhed. Lad voksenfunktioner ligge på de voksnes telefoner med deres eget login, og læg ikke noget følsomt på den fælles skærm.
+
+---
+
+[← Oversigt](README.md) · [Forrige: Beskriv jeres ønsker, og byg](07-oensker.md)

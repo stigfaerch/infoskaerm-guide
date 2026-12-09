@@ -6,6 +6,8 @@ Det sværeste er at komme fra "jeg har en computer" til "Home Assistant kører o
 
 Det er en proces, du kan følge, ikke en færdig pakke. Du behøver ikke have prøvet Linux før.
 
+**Et fællesprojekt.** Guiden er et community-projekt, hvor vi hjælper hinanden. Har du et spørgsmål, har du fundet en fejl, eller mangler der noget? Så åbn et *issue* på GitHub, hvor guiden ligger. Her kan andre se spørgsmålet, svare og bidrage, og det gør guiden bedre for alle.
+
 **Virker det for teknisk at kaste sig ud i alene?** Så alliér dig med en, der er tilpas teknisk kyndig. Især installationen af Linux og sikkerheden er gode steder at være to.
 
 ## Ansvar

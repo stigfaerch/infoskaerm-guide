@@ -417,3 +417,7 @@ IDÉ: Genkend, hvem der kommer hjem
 Skærmen foreslår selv personen, når man kommer ind ad døren. Hint: Bluetooth fra
 telefon eller nøglering. Aftal i familien, om I vil have det.
 ```
+
+---
+
+[← Oversigt](README.md) · [Forrige: Backup og vejen tilbage](06-backup.md) · Næste: [Tilpas undervejs](08-tilpas.md)
